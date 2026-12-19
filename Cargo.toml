@@ -1,0 +1,22 @@
+[package]
+name = "starfront"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "0.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+
+[package.metadata.android]
+package_name = "rust.starfront"
+label = "Звёздный рубеж"
+version_code = 1
+version_name = "0.1"
+fullscreen = true
+build_targets = ["armv7-linux-androideabi", "aarch64-linux-android"]
+
+[package.metadata.android.activity_attributes]
+"android:screenOrientation" = "portrait"
